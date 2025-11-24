@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+.navbar {
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 2px 5px #ccc;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.search-container {
+    position: relative;
+}
+
+#searchBox {
+    padding: 8px;
+    width: 300px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+#suggestions {
+    position: absolute;
+    background: white;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-top: none;
+    max-height: 200px;
+    overflow-y: auto;
+    display: none;
+}
+
+#suggestions div {
+    padding: 8px;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background: #eee;
+}
+
+.filters select,
+.cart-btn,
+.back-btn {
+    margin-left: 10px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-btn,
+.back-btn {
+    text-decoration: none;
+    color: white;
+    background: #4a90e2;
+}
+
+.product-container {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.product-card img {
+    width: 60%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 5px;
+    width: 60%;
+    display: block;   
+    margin: 0 auto; 
+}
+
+.product-card button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-container {
+    padding: 20px;
+}
+
+.cart-item {
+    background: white;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.cart-summary {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    box-shadow: 0px 2px 5px #ccc;
+}
+.cart-item {
+    display: flex;
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.cart-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.qty-box button {
+    padding: 5px 10px;
+    background: #4a90e2;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.remove-btn {
+    padding: 6px 10px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

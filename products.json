@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Nike Air Zoom",
+        "price": 1499,
+        "brand": "Nike",
+        "fastSeller": true,
+        "image": "https://dummyimage.com/300x300/000/fff&text=Nike+Air+Zoom"
+    },
+    {
+        "id": 2,
+        "name": "Adidas Ultraboost",
+        "price": 1799,
+        "brand": "Adidas",
+        "fastSeller": false,
+        "image": "https://dummyimage.com/300x300/333/fff&text=Adidas+Ultraboost"
+    },
+    {
+        "id": 3,
+        "name": "Puma Velocity Nitro",
+        "price": 1299,
+        "brand": "Puma",
+        "fastSeller": true,
+        "image": "https://dummyimage.com/300x300/555/fff&text=Puma+Velocity"
+    },
+    {
+        "id": 4,
+        "name": "Reebok Flex",
+        "price": 999,
+        "brand": "Reebok",
+        "fastSeller": false,
+        "image": "https://dummyimage.com/300x300/888/fff&text=Reebok+Flex"
+    },
+    {
+        "id": 5,
+        "name": "Skechers Go Run",
+        "price": 1599,
+        "brand": "Skechers",
+        "fastSeller": true,
+        "image": "https://dummyimage.com/300x300/222/fff&text=Skechers+Go+Run"
+    }
+]
